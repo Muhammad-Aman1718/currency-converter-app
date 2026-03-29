@@ -16,7 +16,7 @@ import Conversion from '../screens/Conversion';
 import CustomTabBarButton from '../components/CustomTabBarButton/CustomTabBarButton';
 import { Screenstypes } from '../types/type';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
-import { ICONS } from '../utils/ConstantData';
+import { FILL_ICONS, ICONS } from '../utils/ConstantData';
 import { theme } from '../utils/useTheme';
 
 const BottomNavigation = () => {
@@ -42,12 +42,16 @@ const BottomNavigation = () => {
           tabBarIcon: ({ focused }) => {
             return (
               <SvgIcon
-                xmlPath={ICONS[route.name as keyof Screenstypes]}
-                color={
+                xmlPath={
                   focused
-                    ? theme.lightColor.iconActiveColor
-                    : theme.lightColor.iconInActiveColor
+                    ? FILL_ICONS[route.name as keyof Screenstypes]
+                    : ICONS[route.name as keyof Screenstypes]
                 }
+                // color={
+                //   focused
+                //     ? theme.lightColor.iconActiveColor
+                //     : theme.lightColor.iconInActiveColor
+                // }
               />
             );
           },

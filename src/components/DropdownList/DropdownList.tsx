@@ -1,9 +1,9 @@
-import React, { useState } from 'react';
-import { StyleSheet, View, Text, Image } from 'react-native';
+import React from 'react';
+import RenderDropdownItem from '../RenderDropdownItem/RenderDropdownItem';
+import { View, Text } from 'react-native';
 import { Dropdown } from 'react-native-element-dropdown';
 import { CURRENCY_DATA, CURRENCY_DATA_OBJ } from '../../utils/ConstantData';
 import { PropsTypes } from '../../types/type';
-import RenderDropdownItem from '../RenderDropdownItem/RenderDropdownItem';
 import { styles } from './style';
 
 const DropdownList: React.FC<PropsTypes> = ({ currency, setCurrency }) => {
@@ -22,7 +22,6 @@ const DropdownList: React.FC<PropsTypes> = ({ currency, setCurrency }) => {
         autoScroll={false}
         value={currency}
         onChange={item => {
-          console.log('this is item value   : ', item.value);
           setCurrency(item.value);
         }}
         search

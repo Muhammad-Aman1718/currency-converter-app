@@ -3,10 +3,10 @@ import { theme } from '../../utils/useTheme';
 
 export const styles = StyleSheet.create({
   dropDownContainer: {
-    backgroundColor: '#EEEEEE',
+    backgroundColor: theme.lightColor.secondary,
   },
   dropdown: {
-    width: 100,
+    width: 110,
     height: 45,
     borderRadius: 8,
     paddingHorizontal: 8,
@@ -23,12 +23,12 @@ export const styles = StyleSheet.create({
   placeholderStyle: {
     fontSize: 16,
     fontFamily: theme.fontFamily.PoppinsMedium,
-    color: '#333',
+    color: theme.lightColor.inputTextColor,
   },
   selectedTextStyle: {
     fontSize: 14,
     fontFamily: theme.fontFamily.PoppinsMedium,
-    color: '#616161',
+    color: theme.lightColor.iconInActiveColor,
     marginLeft: 8,
   },
   inputSearchStyle: {
