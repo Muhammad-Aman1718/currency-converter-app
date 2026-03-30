@@ -1,5 +1,10 @@
 import { StyleSheet } from 'react-native';
 import { theme } from '../../utils/useTheme';
+import {
+  horizontalScale,
+  moderateScale,
+  verticalScale,
+} from '../../utils/Responsive';
 
 export const styles = StyleSheet.create({
   mainContainer: {
@@ -7,8 +12,8 @@ export const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    paddingVertical: 14,
-    paddingHorizontal: 16,
+    paddingVertical: verticalScale(14),
+    paddingHorizontal: horizontalScale(16),
   },
   topBorder: {
     borderTopLeftRadius: 20,
@@ -21,29 +26,29 @@ export const styles = StyleSheet.create({
     borderBottomRightRadius: 20,
   },
 
-  flagText: { fontSize: 18, marginRight: 8 },
+  flagText: { fontSize: moderateScale(18), marginRight: horizontalScale(8) },
   currency: {
     color: theme.lightColor.iconInActiveColor,
-    fontSize: 14,
+    fontSize: moderateScale(14),
     fontWeight: '600',
   },
   amountWrapper: { flexDirection: 'row', alignItems: 'center' },
   payText: {
     color: theme.lightColor.currencyText,
     fontWeight: '500',
-    fontSize: 13,
-    marginRight: 8,
+    fontSize: moderateScale(13),
+    marginRight: horizontalScale(8),
     fontFamily: theme.fontFamily.PoppinsMedium,
   },
   amount: {
     color: 'black',
-    fontSize: 20,
+    fontSize: moderateScale(20),
     maxWidth: 100,
     fontFamily: theme.fontFamily.PoppinsBold,
   },
   inputField: {
     color: 'black',
-    fontSize: 20,
+    fontSize: moderateScale(20),
     maxWidth: 100,
     fontFamily: theme.fontFamily.PoppinsBold,
   },
@@ -52,35 +57,35 @@ export const styles = StyleSheet.create({
     backgroundColor: theme.lightColor.secondary,
   },
   dropdown: {
-    width: 100,
-    height: 45,
-    borderRadius: 8,
-    paddingHorizontal: 8,
+    width: horizontalScale(100),
+    height: verticalScale(45),
+    borderRadius: moderateScale(8),
+    paddingHorizontal: horizontalScale(8),
   },
   listContainer: {
-    borderRadius: 12,
+    borderRadius: moderateScale(12),
     marginTop: 5,
   },
   imageStyle: {
-    width: 20,
-    height: 16,
-    borderRadius: 2,
+    width: horizontalScale(20),
+    height: verticalScale(16),
+    borderRadius: moderateScale(2),
   },
   placeholderStyle: {
-    fontSize: 16,
+    fontSize: moderateScale(16),
     fontWeight: '500',
     color: theme.lightColor.inputTextColor,
   },
   selectedTextStyle: {
-    fontSize: 14,
+    fontSize: moderateScale(14),
     fontWeight: '500',
     color: theme.lightColor.iconInActiveColor,
     marginLeft: 8,
   },
   inputSearchStyle: {
-    height: 35,
-    fontSize: 12,
-    borderRadius: 8,
+    height: verticalScale(35),
+    fontSize: moderateScale(12),
+    borderRadius: moderateScale(8),
   },
   itemRow: {
     flexDirection: 'row',
@@ -89,7 +94,7 @@ export const styles = StyleSheet.create({
   },
   itemText: {
     marginLeft: 10,
-    fontSize: 14,
+    fontSize: moderateScale(14),
     color: theme.lightColor.inputTextColor,
   },
 });

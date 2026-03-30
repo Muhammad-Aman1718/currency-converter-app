@@ -37,7 +37,7 @@ const CardPayment: React.FC<PropsTypes> = ({
             placeholder="00.00"
             placeholderTextColor={theme.lightColor.black}
             keyboardType="numeric"
-            maxLength={15}
+            maxLength={20}
             onChangeText={setChangeAmount}
           ></TextInput>
         ) : (

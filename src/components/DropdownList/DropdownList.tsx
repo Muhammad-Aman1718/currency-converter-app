@@ -5,6 +5,7 @@ import { Dropdown } from 'react-native-element-dropdown';
 import { CURRENCY_DATA, CURRENCY_DATA_OBJ } from '../../utils/ConstantData';
 import { PropsTypes } from '../../types/type';
 import { styles } from './style';
+import { horizontalScale, moderateScale } from '../../utils/Responsive';
 
 const DropdownList: React.FC<PropsTypes> = ({ currency, setCurrency }) => {
   console.log('this is dropDown Component');
@@ -30,7 +31,12 @@ const DropdownList: React.FC<PropsTypes> = ({ currency, setCurrency }) => {
         searchField="name"
         searchPlaceholder="Search..."
         renderLeftIcon={() => (
-          <Text style={{ fontSize: 17, marginRight: 4 }}>
+          <Text
+            style={{
+              fontSize: moderateScale(17),
+              marginRight: horizontalScale(4),
+            }}
+          >
             {CURRENCY_DATA_OBJ[currency].flag}
           </Text>
         )}

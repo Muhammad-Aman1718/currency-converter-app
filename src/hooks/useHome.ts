@@ -1,12 +1,11 @@
-import { StyleSheet, Text, View } from 'react-native';
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { CURRENCY_DATA_OBJ } from '../utils/ConstantData';
 import Api from '../utils/Api';
 
 const useHome = () => {
-  const insets = useSafeAreaInsets();
   const { allrates } = Api();
+  const insets = useSafeAreaInsets();
   const [payAmount, setPayAmount] = useState('1');
   const [getAmount, setGetAmount] = useState('2');
   const [changeAmount, setChangeAmount] = useState<string | undefined>();

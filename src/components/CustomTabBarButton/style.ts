@@ -1,5 +1,6 @@
-import { StyleSheet } from "react-native";
-import { theme } from "../../utils/useTheme";
+import { StyleSheet } from 'react-native';
+import { theme } from '../../utils/useTheme';
+import { horizontalScale, moderateScale, verticalScale } from '../../utils/Responsive';
 
 export const styles = StyleSheet.create({
   customButtonContainer: {
@@ -19,9 +20,9 @@ export const styles = StyleSheet.create({
     // }),
   },
   customButton: {
-    width: 75,
-    height: 75,
-    borderRadius: 50,
+    width: horizontalScale(75),
+    height: verticalScale(75),
+    borderRadius: moderateScale(50),
     backgroundColor: theme.lightColor.customButtonBg,
     justifyContent: 'center',
     alignItems: 'center',
@@ -29,4 +30,3 @@ export const styles = StyleSheet.create({
     borderColor: theme.lightColor.white,
   },
 });
-

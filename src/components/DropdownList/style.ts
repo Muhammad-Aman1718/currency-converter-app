@@ -1,39 +1,44 @@
 import { StyleSheet } from 'react-native';
 import { theme } from '../../utils/useTheme';
+import {
+  horizontalScale,
+  moderateScale,
+  verticalScale,
+} from '../../utils/Responsive';
 
 export const styles = StyleSheet.create({
   dropDownContainer: {
     backgroundColor: theme.lightColor.secondary,
   },
   dropdown: {
-    width: 110,
-    height: 45,
-    borderRadius: 8,
-    paddingHorizontal: 8,
+    width: horizontalScale(110),
+    height: verticalScale(45),
+    borderRadius: moderateScale(8),
+    paddingHorizontal: horizontalScale(8),
   },
   listContainer: {
-    borderRadius: 12,
-    marginTop: 5,
+    borderRadius: moderateScale(12),
+    marginTop: verticalScale(5),
   },
   imageStyle: {
-    width: 20,
-    height: 16,
-    borderRadius: 2,
+    width: horizontalScale(20),
+    height: verticalScale(16),
+    borderRadius: moderateScale(2),
   },
   placeholderStyle: {
-    fontSize: 16,
+    fontSize: moderateScale(16),
     fontFamily: theme.fontFamily.PoppinsMedium,
     color: theme.lightColor.inputTextColor,
   },
   selectedTextStyle: {
-    fontSize: 14,
+    fontSize: moderateScale(14),
     fontFamily: theme.fontFamily.PoppinsMedium,
     color: theme.lightColor.iconInActiveColor,
-    marginLeft: 8,
+    marginLeft: horizontalScale(8),
   },
   inputSearchStyle: {
-    height: 35,
-    fontSize: 12,
-    borderRadius: 8,
+    height: verticalScale(35),
+    fontSize: moderateScale(12),
+    borderRadius: moderateScale(8),
   },
 });

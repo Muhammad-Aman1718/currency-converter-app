@@ -1,26 +1,33 @@
 import { StyleSheet } from 'react-native';
 import { theme } from '../../utils/useTheme';
+import {
+  horizontalScale,
+  moderateScale,
+  verticalScale,
+} from '../../utils/Responsive';
 
 export const styles = StyleSheet.create({
-  mainContainer: { flex: 1, backgroundColor: theme.lightColor.white },
-  content: { paddingHorizontal: 20, paddingTop: 20 },
+  mainContainer: { flex: 1, backgroundColor: theme.lightColor.primary },
+  content: {
+    paddingHorizontal: horizontalScale(20),
+    paddingTop: verticalScale(20),
+  },
   rateWrapper: { alignItems: 'flex-end', marginBottom: 15 },
   usdRateBadge: {
     backgroundColor: theme.lightColor.usdRateBadgeBg,
-    paddingHorizontal: 12,
-    paddingVertical: 6,
-    borderRadius: 20,
+    paddingHorizontal: horizontalScale(12),
+    paddingVertical: verticalScale(6),
+    borderRadius: moderateScale(20),
   },
   usdRateText: {
     color: theme.lightColor.usdRateTextColor,
-    fontSize: 12,
-    // fontWeight: '600',
+    fontSize: moderateScale(12),
     fontFamily: theme.fontFamily.PoppinsSemiBold,
   },
   cardWrapper: {
-    borderRadius: 24,
+    borderRadius: moderateScale(24),
     backgroundColor: theme.lightColor.secondary,
-    marginBottom: 25,
+    marginBottom: verticalScale(25),
     zIndex: 1,
     position: 'relative',
     overflow: 'visible',
@@ -28,18 +35,18 @@ export const styles = StyleSheet.create({
   infoRow: {
     flexDirection: 'row',
     justifyContent: 'space-between',
-    paddingHorizontal: 4,
-    marginBottom: 20,
+    paddingHorizontal: horizontalScale(4),
+    marginBottom: verticalScale(20),
   },
   infoLabel: {
     color: theme.lightColor.black,
-    fontSize: 13,
+    fontSize: moderateScale(13),
     lineHeight: 20,
     fontFamily: 'Poppins-Regular',
   },
   infoValue: {
     color: theme.lightColor.feesTextColor,
-    fontSize: 16,
+    fontSize: moderateScale(16),
     lineHeight: 22,
     fontFamily: 'Poppins-SemiBold',
   },
@@ -54,9 +61,9 @@ export const styles = StyleSheet.create({
   },
 
   arrowCircle: {
-    width: 32,
-    height: 32,
-    borderRadius: 20,
+    width: horizontalScale(32),
+    height: verticalScale(32),
+    borderRadius: moderateScale(20),
     backgroundColor: theme.lightColor.feesTextColor,
     justifyContent: 'center',
     alignItems: 'center',
@@ -64,7 +71,7 @@ export const styles = StyleSheet.create({
   savingsWrapper: { paddingHorizontal: 4 },
   savingsText: {
     color: theme.lightColor.green,
-    fontSize: 14,
+    fontSize: moderateScale(14),
     lineHeight: 20,
     fontFamily: 'Poppins-Regular',
   },

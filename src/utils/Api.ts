@@ -1,5 +1,4 @@
-import { StyleSheet, Text, View } from 'react-native';
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 
 const Api = () => {
   const [allrates, setAllRates] = useState<Record<string, number>>({});
@@ -13,7 +12,7 @@ const Api = () => {
         const response = await fetch(
           `https://v6.exchangerate-api.com/v6/8c7fad5168527e2215a3c25d/latest/USD`,
         );
-        console.log("this is ------------------")
+        console.log('this is ------------------');
         if (!response.ok) {
           throw new Error('Network response was not ok');
         }
@@ -37,5 +36,3 @@ const Api = () => {
 };
 
 export default Api;
-
-const styles = StyleSheet.create({});

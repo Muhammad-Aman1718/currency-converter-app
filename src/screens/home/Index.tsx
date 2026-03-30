@@ -20,7 +20,6 @@ const Home = () => {
     setPayAmount,
     getAmount,
     setGetAmount,
-    changeAmount,
     setChangeAmount,
     handleSwap,
   } = useHome();

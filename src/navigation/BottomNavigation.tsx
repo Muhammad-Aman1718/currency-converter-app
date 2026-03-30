@@ -18,6 +18,7 @@ import { Screenstypes } from '../types/type';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { FILL_ICONS, ICONS } from '../utils/ConstantData';
 import { theme } from '../utils/useTheme';
+import { moderateScale } from '../utils/Responsive';
 
 const BottomNavigation = () => {
   const Tab = createBottomTabNavigator();
@@ -70,7 +71,7 @@ const BottomNavigation = () => {
             },
             tabBarLabelStyle: {
               color: theme.lightColor.settingTextColor,
-              fontSize: 8,
+              fontSize: moderateScale(8),
               top: -5,
               fontFamily: theme.fontFamily.PoppinsMedium,
             },

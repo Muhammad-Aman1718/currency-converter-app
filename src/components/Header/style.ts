@@ -1,23 +1,28 @@
 import { StyleSheet } from 'react-native';
 import { theme } from '../../utils/useTheme';
+import {
+  horizontalScale,
+  moderateScale,
+  verticalScale,
+} from '../../utils/Responsive';
 
 export const styles = StyleSheet.create({
   headerContainer: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    paddingHorizontal: 18,
-    paddingVertical: 12,
-    backgroundColor: theme.lightColor.homeHeaderBg,
+    paddingHorizontal: horizontalScale(18),
+    paddingVertical: verticalScale(12),
+    backgroundColor: theme.lightColor.primary,
   },
   logoWrapper: {
     flexDirection: 'row',
     alignItems: 'center',
   },
   profileCircle: {
-    width: 45,
-    height: 45,
-    borderRadius: 22.5,
+    width: horizontalScale(45),
+    height: verticalScale(45),
+    borderRadius: moderateScale(22.5),
     backgroundColor: theme.lightColor.profileCircleBg,
     justifyContent: 'center',
     alignItems: 'center',
@@ -25,7 +30,7 @@ export const styles = StyleSheet.create({
   },
   profileText: {
     color: theme.lightColor.iconInActiveColor,
-    fontSize: 16,
+    fontSize: moderateScale(16),
     fontFamily: theme.fontFamily.PoppinsBold,
     letterSpacing: 0.5,
   },
@@ -33,9 +38,9 @@ export const styles = StyleSheet.create({
     position: 'absolute',
     bottom: 2,
     right: 2,
-    width: 10,
-    height: 10,
-    borderRadius: 5,
+    width: horizontalScale(10),
+    height: verticalScale(10),
+    borderRadius: moderateScale(5),
     backgroundColor: theme.lightColor.notificationCountBg,
   },
 });

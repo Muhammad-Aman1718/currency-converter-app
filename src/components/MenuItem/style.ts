@@ -1,12 +1,17 @@
 import { StyleSheet } from 'react-native';
 import { theme } from '../../utils/useTheme';
+import {
+  horizontalScale,
+  moderateScale,
+  verticalScale,
+} from '../../utils/Responsive';
 
 export const styles = StyleSheet.create({
   container: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    paddingVertical: 18,
+    paddingVertical: verticalScale(18),
     backgroundColor: theme.lightColor.primary,
   },
   borderBottom: {
@@ -18,37 +23,37 @@ export const styles = StyleSheet.create({
     alignItems: 'center',
   },
   iconWrapper: {
-    width: 25,
+    width: horizontalScale(25),
     alignItems: 'center',
     marginRight: 24,
   },
   labelText: {
-    fontSize: 16,
+    fontSize: moderateScale(16),
     color: theme.lightColor.settingTextColor,
     fontFamily: theme.fontFamily.PoppinsRegular,
   },
   countBadge: {
     backgroundColor: theme.lightColor.notificationCountBg,
-    borderRadius: 12,
+    borderRadius: moderateScale(12),
     minWidth: 20,
-    height: 20,
+    height: verticalScale(20),
     justifyContent: 'center',
     alignItems: 'center',
   },
   countText: {
     color: theme.lightColor.white,
-    fontSize: 12,
+    fontSize: moderateScale(12),
     fontFamily: theme.fontFamily.PoppinsRegular,
   },
   rewardsBadge: {
     backgroundColor: theme.lightColor.rewardsBadgeBg,
-    borderRadius: 16,
-    paddingHorizontal: 12,
-    paddingVertical: 6,
+    borderRadius: moderateScale(16),
+    paddingHorizontal: horizontalScale(12),
+    paddingVertical: verticalScale(6),
   },
   rewardsText: {
     color: theme.lightColor.rewardTextColor,
-    fontSize: 12,
+    fontSize: moderateScale(12),
     fontFamily: theme.fontFamily.PoppinsRegular,
   },
 });
