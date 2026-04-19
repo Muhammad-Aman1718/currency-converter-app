@@ -15,6 +15,7 @@ const useHome = () => {
     setPayAmount(getAmount);
     setGetAmount(temp);
   };
+
   console.log('this is useHome hook');
   const payAmountLabel = CURRENCY_DATA_OBJ[payAmount].label;
   const getAmountLabel = CURRENCY_DATA_OBJ[getAmount].label;

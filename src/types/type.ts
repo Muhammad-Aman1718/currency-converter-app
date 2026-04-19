@@ -1,3 +1,5 @@
+import type { TextInputProps } from 'react-native';
+
 export type RootStackParamList = {
   Profile: undefined;
   Home: undefined;
